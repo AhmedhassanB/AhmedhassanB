@@ -20,19 +20,16 @@ DEVICON = "https://raw.githubusercontent.com/devicons/devicon/master/icons"
 TOOLS = [
     ("Python", f"{DEVICON}/python/python-original.svg", "https://www.python.org"),
     ("R", f"{DEVICON}/r/r-original.svg", "https://www.r-project.org/"),
+    ("AWS", "https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg", "https://aws.amazon.com/"),
     ("Power BI", "https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg", "https://powerbi.microsoft.com/"),
     ("Excel", "https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg", "https://www.microsoft.com/en-us/microsoft-365/excel"),
-    ("SQL Server", "https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg", "https://www.microsoft.com/en-us/sql-server"),
-    ("MySQL", f"{DEVICON}/mysql/mysql-original-wordmark.svg", "https://www.mysql.com/"),
     ("MongoDB", f"{DEVICON}/mongodb/mongodb-original-wordmark.svg", "https://www.mongodb.com/"),
     ("C++", f"{DEVICON}/cplusplus/cplusplus-original.svg", "https://isocpp.org/"),
     ("Java", f"{DEVICON}/java/java-original.svg", "https://www.java.com"),
     ("JavaScript", f"{DEVICON}/javascript/javascript-original.svg", "https://developer.mozilla.org/en-US/docs/Web/JavaScript"),
     ("TypeScript", f"{DEVICON}/typescript/typescript-original.svg", "https://www.typescriptlang.org/"),
     ("Node.js", f"{DEVICON}/nodejs/nodejs-original-wordmark.svg", "https://nodejs.org"),
-    ("React", f"{DEVICON}/react/react-original-wordmark.svg", "https://react.dev/"),
     ("Git", "https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg", "https://git-scm.com/"),
-    ("AWS", "https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg", "https://aws.amazon.com/"),
 ]
 
 
