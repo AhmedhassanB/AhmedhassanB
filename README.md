@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="./assets/banner.svg" alt="Ahmed Mohamed — Data Analyst · Software Developer" width="100%" />
+  <img src="./assets/banner.svg" alt="Ahmed Mohamed — AI Engineer" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/AhmedhassanB">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=24&duration=3500&pause=900&color=67E8F9&center=true&vCenter=true&width=700&lines=Turning+data+into+decisions;Python+%C2%B7+R+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+Excel;Building+dashboards+%26+software" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=24&duration=3500&pause=900&color=67E8F9&center=true&vCenter=true&width=700&lines=AI+Engineer;Building+intelligent+systems;Python+%C2%B7+R+%C2%B7+SQL+%C2%B7+Power+BI" alt="Typing intro" />
   </a>
 </p>
 
