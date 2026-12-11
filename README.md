@@ -22,6 +22,7 @@
   <a href="https://nodejs.org" target="_blank"><img src="./assets/icons/node-js.svg" alt="Node.js" title="Node.js" width="56" height="56"/></a>
   <a href="https://react.dev/" target="_blank"><img src="./assets/icons/react.svg" alt="React" title="React" width="56" height="56"/></a>
   <a href="https://git-scm.com/" target="_blank"><img src="./assets/icons/git.svg" alt="Git" title="Git" width="56" height="56"/></a>
+  <a href="https://aws.amazon.com/" target="_blank"><img src="./assets/icons/aws.svg" alt="AWS" title="AWS" width="56" height="56"/></a>
 </p>
 
 <!-- Connect With Me -->

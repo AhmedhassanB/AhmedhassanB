@@ -32,6 +32,7 @@ TOOLS = [
     ("Node.js", f"{DEVICON}/nodejs/nodejs-original-wordmark.svg", "https://nodejs.org"),
     ("React", f"{DEVICON}/react/react-original-wordmark.svg", "https://react.dev/"),
     ("Git", "https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg", "https://git-scm.com/"),
+    ("AWS", "https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg", "https://aws.amazon.com/"),
 ]
 
 
