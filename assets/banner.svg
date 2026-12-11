@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Ahmed Mohamed — Data Analyst and Software Developer">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#1b1546"/>
+      <stop offset="60%" stop-color="#0e0b26"/>
+      <stop offset="100%" stop-color="#07060f"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="35%" stop-color="#818cf8"/>
+      <stop offset="55%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.3 0;0.3 0;-0.3 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softglow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .t { font-family: 'Segoe UI', 'Trebuchet MS', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: Consolas, 'SFMono-Regular', Menlo, monospace; }
+    .twinkle { animation: tw 3s ease-in-out infinite; }
+    .twinkle:nth-of-type(2n) { animation-delay: 1s; }
+    .twinkle:nth-of-type(3n) { animation-delay: 2s; }
+    @keyframes tw { 0%,100% { opacity: .2 } 50% { opacity: .9 } }
+    .pulse { animation: pu 4s ease-in-out infinite; }
+    @keyframes pu { 0%,100% { opacity: .55 } 50% { opacity: 1 } }
+  </style>
+
+  <!-- card -->
+  <rect x="10" y="10" width="980" height="300" rx="22" fill="url(#bg)"/>
+  <rect x="10" y="10" width="980" height="300" rx="22" fill="url(#grid)"/>
+  <rect class="pulse" x="22" y="22" width="956" height="276" rx="16" fill="none" stroke="url(#border)" stroke-width="2.5" filter="url(#softglow)"/>
+
+  <!-- corner brackets -->
+  <g stroke="#34d399" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M48 76V48H76"/><path d="M924 48H952V76"/>
+    <path d="M48 244V272H76"/><path d="M924 272H952V244"/>
+  </g>
+
+  <!-- decorative chart lines (data theme) -->
+  <g fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.55">
+    <polyline points="80,265 105,250 130,256 155,232 180,240 205,214" stroke="#22d3ee" filter="url(#softglow)"/>
+    <polyline points="795,214 820,236 845,224 870,248 895,238 920,262" stroke="#8b5cf6" filter="url(#softglow)"/>
+  </g>
+  <g fill="#22d3ee" opacity="0.7"><circle cx="205" cy="214" r="3.5"/></g>
+  <g fill="#8b5cf6" opacity="0.7"><circle cx="795" cy="214" r="3.5"/></g>
+
+  <!-- stars -->
+  <g fill="#c7d2fe">
+    <circle class="twinkle" cx="140" cy="70" r="1.4"/>
+    <circle class="twinkle" cx="300" cy="250" r="1.2"/>
+    <circle class="twinkle" cx="420" cy="60" r="1.1"/>
+    <circle class="twinkle" cx="610" cy="265" r="1.4"/>
+    <circle class="twinkle" cx="700" cy="75" r="1.2"/>
+    <circle class="twinkle" cx="860" cy="245" r="1.3"/>
+    <circle class="twinkle" cx="900" cy="95" r="1.1"/>
+    <circle class="twinkle" cx="250" cy="95" r="1.0"/>
+  </g>
+
+  <!-- text -->
+  <text class="mono" x="500" y="102" text-anchor="middle" font-size="15" letter-spacing="6" fill="#34d399">‹ AHMEDHASSANB ›</text>
+  <text class="t" x="500" y="178" text-anchor="middle" font-size="66" font-weight="700" letter-spacing="2" fill="url(#name)" filter="url(#glow)">Ahmed Mohamed</text>
+  <line x1="330" y1="204" x2="670" y2="204" stroke="#818cf8" stroke-width="2" stroke-dasharray="8 6" opacity="0.8"/>
+  <text class="t" x="500" y="240" text-anchor="middle" font-size="19" letter-spacing="3" fill="#cbd5e1">Data Analyst · Software Developer</text>
+</svg>
