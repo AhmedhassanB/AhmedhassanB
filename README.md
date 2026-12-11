@@ -47,10 +47,6 @@
 </p>
 
 <!-- GitHub Contribution -->
-<h2 align="center">📈 GitHub Contribution</h2>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AhmedhassanB/AhmedhassanB/output/activity.svg" alt="Contribution activity" width="100%" />
-</p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/AhmedhassanB/AhmedhassanB/output/snake-card.svg" alt="GitHub contribution snake" width="100%" />
 </p>
