@@ -49,12 +49,8 @@
 <!-- GitHub Contribution -->
 <h2 align="center">📈 GitHub Contribution</h2>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AhmedhassanB&bg_color=0d1117&color=67e8f9&line=8b5cf6&point=34d399&area=true&area_color=8b5cf6&hide_border=true&radius=12" alt="Contribution activity graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/AhmedhassanB/AhmedhassanB/output/activity.svg" alt="Contribution activity" width="100%" />
 </p>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AhmedhassanB/AhmedhassanB/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AhmedhassanB/AhmedhassanB/output/github-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/AhmedhassanB/AhmedhassanB/output/github-snake.svg" width="100%" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/AhmedhassanB/AhmedhassanB/output/snake-card.svg" alt="GitHub contribution snake" width="100%" />
 </p>
