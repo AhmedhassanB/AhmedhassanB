@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="72" viewBox="0 0 360 72" role="img" aria-label="Languages &amp; Tools">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="80%"><stop offset="0%" stop-color="#1b1546"/><stop offset="100%" stop-color="#07060f"/></radialGradient>
+    <linearGradient id="bd" x1="0%" x2="100%"><stop offset="0%" stop-color="#22d3ee"/><stop offset="50%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient>
+    <linearGradient id="tx" x1="0%" x2="100%"><stop offset="0%" stop-color="#7dd3fc"/><stop offset="35%" stop-color="#818cf8"/><stop offset="60%" stop-color="#34d399"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient>
+    <filter id="glow" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="2" y="2" width="356" height="68" rx="16" fill="url(#bg)" stroke="url(#bd)" stroke-width="2"/>
+  <text x="180.0" y="38.0" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Trebuchet MS, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="1.5" fill="url(#tx)" filter="url(#glow)">Languages &amp; Tools</text>
+  <path d="M18 22V16H24M336 16H342V22M18 50V56H24M336 56H342V50" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+</svg>

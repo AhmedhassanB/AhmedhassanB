@@ -4,7 +4,9 @@
 </p>
 
 <!-- Languages & Tools -->
-<h2 align="center">🛠️ Languages & Tools</h2>
+<p align="center">
+  <img src="./assets/titles/languages-tools.svg" alt="Languages & Tools" height="60" />
+</p>
 <p align="center">
   <a href="https://www.python.org" target="_blank"><img src="./assets/icons/python.svg" alt="Python" title="Python" width="56" height="56"/></a>
   <a href="https://www.r-project.org/" target="_blank"><img src="./assets/icons/r.svg" alt="R" title="R" width="56" height="56"/></a>
@@ -23,7 +25,9 @@
 </p>
 
 <!-- Connect With Me -->
-<h2 align="center">💬 Connect with me</h2>
+<p align="center">
+  <img src="./assets/titles/connect.svg" alt="Connect with me" height="60" />
+</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/ahmed-mo-hassan/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
