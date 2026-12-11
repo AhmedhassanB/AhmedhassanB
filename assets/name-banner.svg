@@ -1,20 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Ahmed Mohamed">
   <defs>
     <radialGradient id="bg" cx="50%" cy="45%" r="70%">
-      <stop offset="0%" stop-color="#1b1546"/>
-      <stop offset="60%" stop-color="#0e0b26"/>
-      <stop offset="100%" stop-color="#07060f"/>
+      <stop offset="0%" stop-color="#0b2530"/>
+      <stop offset="60%" stop-color="#071820"/>
+      <stop offset="100%" stop-color="#040b0f"/>
     </radialGradient>
     <linearGradient id="name" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7dd3fc"/>
-      <stop offset="35%" stop-color="#818cf8"/>
-      <stop offset="55%" stop-color="#34d399"/>
-      <stop offset="100%" stop-color="#a78bfa"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="-0.3 0;0.3 0;-0.3 0" dur="8s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="35%" stop-color="#67e8f9"/>
+      <stop offset="55%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#67e8f9"/>
     </linearGradient>
     <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
       <stop offset="100%" stop-color="#22d3ee"/>
     </linearGradient>
     <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
@@ -47,7 +46,7 @@
   <rect class="pulse" x="22" y="22" width="956" height="276" rx="16" fill="none" stroke="url(#border)" stroke-width="2.5" filter="url(#softglow)"/>
 
   <!-- corner brackets -->
-  <g stroke="#34d399" stroke-width="2.5" fill="none" stroke-linecap="round">
+  <g stroke="#22d3ee" stroke-width="2.5" fill="none" stroke-linecap="round">
     <path d="M48 76V48H76"/><path d="M924 48H952V76"/>
     <path d="M48 244V272H76"/><path d="M924 272H952V244"/>
   </g>
@@ -55,13 +54,13 @@
   <!-- decorative chart lines (data theme) -->
   <g fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.55">
     <polyline points="80,265 105,250 130,256 155,232 180,240 205,214" stroke="#22d3ee" filter="url(#softglow)"/>
-    <polyline points="795,214 820,236 845,224 870,248 895,238 920,262" stroke="#8b5cf6" filter="url(#softglow)"/>
+    <polyline points="795,214 820,236 845,224 870,248 895,238 920,262" stroke="#22d3ee" filter="url(#softglow)"/>
   </g>
   <g fill="#22d3ee" opacity="0.7"><circle cx="205" cy="214" r="3.5"/></g>
-  <g fill="#8b5cf6" opacity="0.7"><circle cx="795" cy="214" r="3.5"/></g>
+  <g fill="#22d3ee" opacity="0.7"><circle cx="795" cy="214" r="3.5"/></g>
 
   <!-- stars -->
-  <g fill="#c7d2fe">
+  <g fill="#a5f3fc">
     <circle class="twinkle" cx="140" cy="70" r="1.4"/>
     <circle class="twinkle" cx="300" cy="250" r="1.2"/>
     <circle class="twinkle" cx="420" cy="60" r="1.1"/>
@@ -73,7 +72,7 @@
   </g>
 
   <!-- text -->
-  <text class="mono" x="500" y="118" text-anchor="middle" font-size="15" letter-spacing="6" fill="#34d399">‹ AHMEDHASSANB ›</text>
+  <text class="mono" x="500" y="118" text-anchor="middle" font-size="15" letter-spacing="6" fill="#22d3ee">‹ AHMEDHASSANB ›</text>
   <text class="t" x="500" y="196" text-anchor="middle" font-size="66" font-weight="700" letter-spacing="2" fill="url(#name)" filter="url(#glow)">Ahmed Mohamed</text>
-  <line x1="330" y1="222" x2="670" y2="222" stroke="#818cf8" stroke-width="2" stroke-dasharray="8 6" opacity="0.8"/>
+  <line x1="330" y1="222" x2="670" y2="222" stroke="#67e8f9" stroke-width="2" stroke-dasharray="8 6" opacity="0.8"/>
 </svg>

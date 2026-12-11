@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="./assets/header.svg" alt="Ahmed Mohamed" width="100%" />
+  <img src="./assets/name-banner.svg" alt="Ahmed Mohamed" width="100%" />
 </p>
 
 <!-- Languages & Tools -->
