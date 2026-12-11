@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Git">
+  <title>Git</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0%" stop-color="#1b1546"/><stop offset="100%" stop-color="#07060f"/></radialGradient>
+    <linearGradient id="bd" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#8b5cf6"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#bg)" stroke="url(#bd)" stroke-width="2"/>
+  <rect x="9" y="9" width="46" height="46" rx="10" fill="#e8ebf2"/>
+  <image x="14" y="14" width="36" height="36" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDMyIDMyIj48cGF0aCBkPSJNMzEuMzk2IDE0LjU3NUwxNy40MjUuNjA0YTIuMDYgMi4wNiAwIDAgMC0yLjkxNCAwbC0yLjkgMi45IDMuNjggMy42OGMuODU2LS4zIDEuODM2LS4wOTUgMi41MTguNTg3YTIuNDUgMi40NSAwIDAgMSAuNTgxIDIuNTMzbDMuNTQ3IDMuNTQ3Yy44NTgtLjI5NiAxLjg0OC0uMTA1IDIuNTMzLjU4MmEyLjQ1IDIuNDUgMCAxIDEtMy40NjkgMy40NjhjLS43Mi0uNzItLjg5OC0xLjc4LS41MzQtMi42NjdsLTMuMzA4LTMuMzA4djguNzA1YTIuNSAyLjUgMCAwIDEgLjY1LjQ2NCAyLjQ1IDIuNDUgMCAxIDEtMy40NjggMy40NjggMi40NSAyLjQ1IDAgMCAxIDAtMy40NjhjLjIzNy0uMjM2LjUtLjQxNS44MDMtLjUzNXYtOC43ODZjLS4yOTItLjEyLS41NjYtLjI5Ny0uODAzLS41MzVhMi40NSAyLjQ1IDAgMCAxLS41MjgtMi42ODFsLTMuNjMtMy42MjgtOS41OCA5LjU3YTIuMDYgMi4wNiAwIDAgMCAwIDIuOTE1bDEzLjk3MiAxMy45N2EyLjA2IDIuMDYgMCAwIDAgMi45MTQgMEwzMS4zOTYgMTcuNWEyLjA2IDIuMDYgMCAwIDAgMC0yLjkxNSIgZmlsbD0iI2YwM2MyZSIvPjwvc3ZnPg=="/>
+</svg>
