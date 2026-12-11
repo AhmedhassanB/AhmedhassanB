@@ -1,13 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="./assets/banner.svg" alt="Ahmed Mohamed" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ahmedhassanb&label=Profile%20views&color=7c4dff&style=for-the-badge" alt="Profile views" />
-  <a href="https://github.com/AhmedhassanB?tab=followers">
-    <img src="https://img.shields.io/github/followers/AhmedhassanB?label=Followers&style=for-the-badge&color=10b981&logo=github&logoColor=white" alt="GitHub followers" />
-  </a>
+  <img src="./assets/header.svg" alt="Ahmed Mohamed" width="100%" />
 </p>
 
 <!-- Languages & Tools -->
